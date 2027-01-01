@@ -31,9 +31,9 @@ npm run build
 
 Hasilnya ada di folder `dist`.
 
-## Online lewat Netlify
+## Online di dhafinrakha.com
 
-Repo ini terhubung ke Netlify. Setiap `git push` ke `main` otomatis di-build dan diterbitkan. Pengaturan build ada di `netlify.toml`.
+Website dihosting di GitHub Pages. Setiap `git push` ke `main` otomatis di-build dan diterbitkan oleh GitHub Actions (`.github/workflows/deploy.yml`). Progresnya bisa dilihat di tab Actions pada repo.
 
 ## Yang belum diisi
 
