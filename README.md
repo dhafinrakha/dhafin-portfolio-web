@@ -31,6 +31,10 @@ npm run build
 
 Hasilnya ada di folder `dist`.
 
+## Online lewat Netlify
+
+Repo ini terhubung ke Netlify. Setiap `git push` ke `main` otomatis di-build dan diterbitkan. Pengaturan build ada di `netlify.toml`.
+
 ## Yang belum diisi
 
 Link Fun dan About belum punya alamat. Di `index.html`, cari `data-todo`, isi `href`, lalu hapus atribut `data-todo`.
